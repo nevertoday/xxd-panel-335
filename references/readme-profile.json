@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 335｜Underground Stamp: keeps the photo and cuts its subject down to one small DIY street emblem, like a badge from an underground label, zine or crew — a bold, slightly irregular silhouette built from circles, arcs, thick lines and solid blocks that stays readable at tiny sizes, off-centre or partly cropped, in two to five spot colours such as red, warm white, black, forest green or deep blue, with screen-print, rubber-stamp, sticker and photocopy texture and uneven ink, plus at most a stamped or condensed-grotesk abbreviation or tag. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-335 or asks for a punk zine badge, streetwear mark, rubber stamp or DIY emblem from a photo.",
-  "short_description": "地下图章：把照片主体收成一枚强剪影、少色手工印刷、缩小也认得出的街头徽章",
+  "short_description": "斑驳专色块·丝网印刷·手作贴纸：把照片主体收成一枚强剪影、少色手工印刷、缩小也认得出的街头徽章",
   "zh-CN": {
-    "name": "地下图章",
+    "name": "斑驳专色块·丝网印刷·手作贴纸",
+    "old_name": "地下图章",
+    "open": "下半幅换成粗纸上的油墨印，原本饱满的光影压成了斑驳色块。颜色只剩寥寥几种，边角还盖着个小章。",
+    "points": [
+      {
+        "title": "给盐田盖上商号章",
+        "text": "「EST. いつかの どこかで」，意思是创立于某时某地。日落盐田那张把它放在左下，右下再盖个红章「塩」。几行商号字一落，原本的风景照就成了盐铺自家的标贴。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "同一种绿印出轻和重",
+        "text": "粗纸吃墨不匀，墨线也带着断口。温室大棚那张只用了一种深绿，底下的叶丛印成了实心重块，到了上头，水雾就散成碎绿点。墨点撒得松，棚顶就显得轻，只用单色也不觉得闷。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "想做出手工印刷味，先把颜色压成两三种专色，按分版叠印来做，不做渐变，再要求墨线断开、色块漏点白。拿去画咖啡杯或者老单车也管用，边角再加个小章，就像市集上的贴纸。",
+    "trick_prompt": "粗纤维纸底，丝网印刷与橡皮章质感，两三种专色套印、不做渐变；主体画成粗粝剪影和断续墨线，留漏白噪点，边角配小图章。",
+    "when": "拍剪影清楚的风景或者物件时用：火山口、温室大棚、果酱罐、河边小屋。",
     "tagline": "把照片主体收成一枚缩到很小也认得出的地下文化街头徽章。",
     "look": "照片里的主体、动作或关键物件被压成一个强轮廓符号，用圆、弧线、粗线和块面拼成，边缘手绘不规整，缩小到贴纸大小也能认出来。整体只有两到五种专色，比如红、暖白、黑、森林绿或深蓝，带着丝网印刷、橡皮章、贴纸和复印留下的油墨不均和轻微错位。符号常常偏在一边或被局部裁掉，周围留白，配一两个辅助小元素。文字最多是一个缩写、编号或盖章式的粗体标签。",
     "traits": [
