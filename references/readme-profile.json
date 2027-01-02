@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 335｜Underground Stamp: keeps the photo and cuts its subject down to one small DIY street emblem, like a badge from an underground label, zine or crew — a bold, slightly irregular silhouette built from circles, arcs, thick lines and solid blocks that stays readable at tiny sizes, off-centre or partly cropped, in two to five spot colours such as red, warm white, black, forest green or deep blue, with screen-print, rubber-stamp, sticker and photocopy texture and uneven ink, plus at most a stamped or condensed-grotesk abbreviation or tag. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-335 or asks for a punk zine badge, streetwear mark, rubber stamp or DIY emblem from a photo.",
+  "skill_description": "XXD Panel 335｜Speckled Spot-Colour Blocks · Screenprint · Handmade Sticker: keeps the photo and cuts its subject down to one small DIY street emblem, like a badge from an underground label, zine or crew — a bold, slightly irregular silhouette built from circles, arcs, thick lines and solid blocks that stays readable at tiny sizes, off-centre or partly cropped, in two to five spot colours such as red, warm white, black, forest green or deep blue, with screen-print, rubber-stamp, sticker and photocopy texture and uneven ink, plus at most a stamped or condensed-grotesk abbreviation or tag. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-335 or asks for a punk zine badge, streetwear mark, rubber stamp or DIY emblem from a photo. Formerly Underground Stamp.",
   "short_description": "斑驳专色块·丝网印刷·手作贴纸：把照片主体收成一枚强剪影、少色手工印刷、缩小也认得出的街头徽章",
   "zh-CN": {
     "name": "斑驳专色块·丝网印刷·手作贴纸",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Underground Stamp",
+    "name": "Speckled Spot-Colour Blocks · Screenprint · Handmade Sticker",
+    "old_name": "Underground Stamp",
+    "open": "The lower half shifts to an ink print on coarse paper, compressing the rich interplay of light and shadow into mottled colour blocks. Just a few colours remain, with a small stamp in the corner.",
+    "points": [
+      {
+        "title": "A shop stamp on the salt pans",
+        "text": "“EST. いつかの どこかで” (established sometime, somewhere) sits at the lower left of the sunset salt pans image. A red “塩” (salt) stamp sits at the lower right. Those few lines of lettering turn the landscape image into the salt shop's own label.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "One green, printed light and heavy",
+        "text": "Coarse paper takes ink unevenly, leaving breaks in the lines. The greenhouse image uses just one deep green: the foliage below prints as a solid, heavy mass, while the mist above breaks into scattered green dots. With the dots spaced loosely, the roof feels light; even one colour doesn't feel dull.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "For a hand-printed feel, reduce the palette to two or three spot colours and layer them by printing each colour from a separate plate. Skip gradients, then ask for broken ink lines and white gaps in the colour blocks. It works for a coffee cup or an old bicycle too; add a small stamp in the corner and it feels like a sticker from a market.",
+    "trick_prompt": "Coarse-fibre paper, the texture of screenprinting and rubber-stamp ink, two or three spot colours printed in layers from separate plates, no gradients; render the main subject as a rough silhouette with broken ink lines, white gaps and speckled texture, and a small stamp in the corner.",
+    "when": "Use this for images of landscapes or objects with clear silhouettes: a volcano crater, a greenhouse, a jam jar, or a riverside cottage.",
     "tagline": "Cuts the subject of your photo into an underground street badge that still reads when shrunk very small.",
     "look": "The subject, action or key object is pressed into one strong-outline symbol built from circles, arcs, thick lines and solid blocks, with irregular hand-drawn edges that stay recognisable even at sticker size. There are only two to five spot colours, such as red, warm white, black, forest green or deep blue, with the uneven ink and slight misregistration of screen printing, rubber stamps, stickers and photocopies. The mark often sits off to one side or is partly cropped, with empty space and one or two small supporting elements. Text is at most an abbreviation, number or stamped bold tag.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "アンダーグラウンド・スタンプ",
-    "tagline": "写真の主役を、ごく小さくしても見分けがつくアンダーグラウンドなストリートバッジにします。",
+    "name": "まだらな特色の色面・シルクスクリーン・手作りステッカー",
+    "old_name": "アンダーグラウンド・スタンプ",
+    "open": "下半分は粗い紙にインクで刷ったような仕上がりです。もとの光と影は、かすれた色面にぎゅっと押し込まれています。色数はわずかで、隅には小さなスタンプもあります。",
+    "points": [
+      {
+        "title": "塩田に屋号のスタンプ",
+        "text": "塩田の夕日の絵では、「EST. いつかの どこかで」が左下に入り、右下には赤い「塩」のスタンプが押されています。「EST.」は創業を表す言葉です。屋号の文字が数行入るだけで、元の写真が塩屋のラベルに変わります。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "同じ緑で軽さと重さを刷り分ける",
+        "text": "粗い紙はインクを均一に吸わず、線にもかすれが出ます。温室の絵は濃い緑1色だけで、下の葉のかたまりを重く刷り、上のミストは細かな緑の点にほどいています。点をまばらに置くと、温室の屋根が軽く見え、単色でも重たい印象になりません。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "手刷りらしさを出すなら、まず色を2〜3色の特色に絞り、版を分けて重ね刷りします。グラデーションは使わず、インクの線を途切れさせたり、色面に白い抜けを残したりします。コーヒーカップや古い自転車にも使えますし、隅に小さなスタンプを添えるとマーケットで売られているステッカーのようです。",
+    "trick_prompt": "粗い繊維の紙を背景に、シルクスクリーンとゴム印の質感。2〜3色の特色を重ね刷りし、グラデーションは使わない。主役はざらついたシルエットと途切れたインク線で描き、白い抜けのノイズを残し、隅に小さなスタンプを添える。",
+    "when": "シルエットがはっきりした風景や物を撮ったときに使います。火口、温室、ジャムの瓶、川辺の小屋などです。",
+    "tagline": "写真の主役を、縮小してもひと目でわかるアンダーグラウンドなストリートバッジに仕立てます。",
     "look": "主役、動き、要となる物が、円、弧、太い線、ベタ面で組んだ輪郭の強い一つの記号に押し込まれます。縁は手描きらしく不揃いで、ステッカー大まで縮めても見分けられます。色はレッド、温かい白、黒、森の緑、深い青など二〜五色の特色だけで、シルクスクリーン、ゴム印、ステッカー、コピー機で刷ったようなインクのむらとわずかなずれがあります。記号は片側に寄せたり一部を切ったりして置かれ、周りの余白に小さな補助要素が一つ二つ添えられます。文字は入っても略号、番号、スタンプ風の太字タグ程度です。",
     "traits": [
-      "アンダーグラウンド文化",
+      "アンダーグラウンドカルチャー",
       "ストリートバッジ",
       "強いシルエット",
       "手刷り",
-      "小さくても読める"
+      "小さくても見分けやすい"
     ],
     "good": [
       "動きや立ち姿に態度がある人物：スケートボード、自転車、帽子にポケットに手、ギター演奏",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "언더그라운드 스탬프",
-    "tagline": "사진 속 주인공을 아주 작게 줄여도 알아볼 수 있는 언더그라운드 스트리트 배지로 만듭니다.",
+    "name": "얼룩진 별색 면 · 실크스크린 · 핸드메이드 스티커",
+    "old_name": "언더그라운드 스탬프",
+    "open": "아래쪽은 거친 종이에 찍은 잉크 인쇄로 바뀌었어요. 원래 풍성했던 빛과 그림자가 얼룩진 색면으로 눌리고, 색은 몇 가지만 남았어요. 모서리에는 작은 도장도 찍혀 있어요.",
+    "points": [
+      {
+        "title": "염전에 가게 도장 찍기",
+        "text": "해 질 무렵의 염전 그림에서는 왼쪽 아래에 'EST. いつかの どこかで'(언젠가 어딘가에서 창업)를 두고, 오른쪽 아래에는 빨간 도장 '塩'(소금)을 찍었어요. 몇 줄의 상호 글자가 더해지자 풍경 사진이 소금 가게의 라벨로 바뀌었어요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "같은 초록으로 가볍고 묵직하게",
+        "text": "거친 종이는 잉크를 고르지 않게 먹고, 잉크 선에도 끊긴 자국이 남아요. 온실 그림은 짙은 초록 한 가지만 써서 아래쪽 잎 무리를 묵직한 덩어리로 인쇄했고, 위쪽의 물안개는 작은 초록 점으로 흩어 놓았어요. 잉크 점을 듬성듬성 찍으니 온실 지붕이 가벼워 보여요. 한 가지 색만 써도 답답하지 않아요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "손으로 찍은 인쇄 느낌을 내려면 먼저 색을 두세 가지 별색으로 줄이고, 실크스크린 오버프린트로 겹쳐 찍어요. 그러데이션은 빼고, 잉크 선은 중간중간 끊기게, 색면 곳곳에 종이 바탕이 드러나게 해요. 이 방법은 커피잔이나 오래된 자전거를 그릴 때도 잘 맞아요. 모서리에 작은 도장을 더하면 장터에서 파는 스티커 같아져요.",
+    "trick_prompt": "거친 섬유질 종이 바탕, 실크스크린 인쇄와 고무 도장 질감, 두세 가지 별색을 실크스크린 오버프린트로 겹쳐 찍고 그러데이션 없음; 주인공은 거친 실루엣과 끊긴 잉크 선으로 표현하고, 흰 점이 드러나는 노이즈를 남기며, 모서리에 작은 도장 배치.",
+    "when": "실루엣이 또렷한 풍경이나 사물을 찍었을 때 써 보세요. 화산 분화구, 온실, 잼 병, 강가의 작은 집에 잘 맞아요.",
+    "tagline": "사진의 주인공을 아주 작게 줄여도 알아볼 수 있는 언더그라운드 스트리트 배지로 담아내요.",
     "look": "주인공, 동작, 핵심 사물을 원, 호, 굵은 선, 면으로 짜 맞춘 윤곽 강한 기호 하나로 압축합니다. 가장자리는 손으로 그린 듯 고르지 않고, 스티커 크기로 줄여도 알아볼 수 있습니다. 색은 빨강, 따뜻한 흰색, 검정, 숲색, 짙은 파랑 같은 별색 두세 가지에서 다섯 가지뿐이며, 실크스크린, 고무도장, 스티커, 복사기로 찍은 듯한 잉크 얼룩과 살짝 어긋난 인쇄가 남습니다. 기호는 한쪽으로 치우치거나 일부가 잘린 채 놓이고, 여백에 작은 보조 요소가 한두 개 붙습니다. 글자는 있어도 약자, 번호, 도장처럼 찍힌 굵은 태그 정도입니다.",
     "traits": [
       "언더그라운드 문화",
       "스트리트 배지",
       "강한 실루엣",
       "수작업 인쇄",
-      "작아도 읽힘"
+      "작은 크기에서도 식별 가능"
     ],
     "good": [
       "동작이나 자세에 태도가 느껴지는 인물: 스케이트보드, 자전거, 모자 쓰고 주머니에 손, 기타 연주",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "الختم السرّي",
-    "tagline": "يقصّ العنصر الرئيسي في صورتك إلى شارة شارع من ثقافة الهامش تبقى مقروءة حتى بحجم صغير جداً.",
+    "name": "كتل لونية مرقّطة · طباعة بالشاشة الحريرية · ملصق يدوي",
+    "old_name": "الختم السرّي",
+    "open": "يتحوّل النصف السفلي إلى طبعة حبر على ورق خشن، فيتحوّل الضوء والظل، اللذان كانا يبدوان ممتلئين، إلى كتل لونية مرقّطة. لا تبقى إلا ألوان قليلة، ويظهر ختم صغير عند إحدى الزوايا.",
+    "points": [
+      {
+        "title": "ختم تجاري للملاحات",
+        "text": "في صورة الملاحات عند الغروب، تظهر عبارة «EST. いつかの どこかで» (تأسست في وقت ما، في مكان ما) في الزاوية السفلية اليسرى. وفي الزاوية السفلية اليمنى يظهر ختم أحمر يحمل «塩» (ملح). وبمجرد إضافة بضعة أسطر تحمل اسم المتجر، تتحوّل صورة المنظر إلى ملصق خاص بمتجر الملح.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "أخضر واحد، خفيف وثقيل",
+        "text": "يمتص الورق الخشن الحبر بشكل غير متساوٍ، وتظهر انقطاعات في خطوط الحبر. في صورة الدفيئة، استُخدم أخضر داكن واحد فقط: طُبعت أوراق النباتات في الأسفل ككتلة كثيفة، وفي الأعلى، تحوّل الضباب إلى نقاط خضراء صغيرة متناثرة. وحين تتباعد نقاط الحبر، يبدو سقف الدفيئة خفيفاً؛ ومع استخدام لون واحد فقط، لا تبدو الصورة رتيبة.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "لإضفاء أثر الطباعة اليدوية، احصر الألوان أولاً في لونين أو ثلاثة من ألوان الطباعة الخاصة، وافصل الألوان إلى لوحين أو ثلاثة، ثم اطبعها متراكبة بالشاشة الحريرية من دون تدرّج. ثم اطلب انقطاع خطوط الحبر وظهور نقاط بيضاء داخل الكتل اللونية. تنفع الطريقة أيضاً لرسم فنجان قهوة أو دراجة قديمة؛ أضف ختماً صغيراً عند إحدى الزوايا، فيبدو العمل كملصق يُباع في سوق.",
+    "trick_prompt": "خلفية من ورق خشن الألياف، ملمس طباعة بالشاشة الحريرية وملمس ختم مطاطي، طبقات متراكبة بلونين أو ثلاثة من ألوان الطباعة الخاصة من دون تدرّج؛ صوّر العنصر الرئيسي كصورة ظلية خشنة وخطوط حبر متقطعة، مع نقاط بيضاء متناثرة، وختم صغير عند إحدى الزوايا.",
+    "when": "يناسب هذا الأسلوب المناظر والأغراض ذات الصور الظلية الواضحة: فوهة بركان، ودفيئة زراعية، ومرطبان مربّى، وكوخ بجانب النهر.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شارة شارع من الثقافة البديلة، تبقى واضحة حتى عند تصغيرها كثيراً.",
     "look": "يُختزل العنصر أو الحركة أو الشيء الأساسي في رمز واحد قوي الحدود مبني من دوائر وأقواس وخطوط سميكة ومساحات مصمتة، بحواف غير منتظمة مرسومة باليد تبقى مفهومة حتى بحجم ملصق صغير. لا تظهر إلا من لونين إلى خمسة ألوان خاصة، مثل الأحمر والأبيض الدافئ والأسود والأخضر الغابي أو الأزرق الداكن، مع تفاوت الحبر والانزياح الخفيف الذي تتركه الطباعة الحريرية والأختام المطاطية والملصقات والنسخ الضوئي. يوضع الرمز غالباً في جانب أو يُقصّ جزء منه، حوله فراغ وعنصر مساعد صغير أو اثنان. وإن وُجد نص فهو اختصار أو رقم أو وسم عريض كأنه مختوم.",
     "traits": [
-      "ثقافة الهامش",
+      "ثقافة بديلة",
       "شارة شارع",
-      "ظلّ قوي",
+      "صورة ظلية قوية",
       "طباعة يدوية",
-      "واضح بحجم صغير"
+      "وضوح بحجم صغير"
     ],
     "good": [
       "أشخاص في حركتهم أو وقفتهم موقف واضح: تزلّج على اللوح، ركوب دراجة، يدان في الجيبين تحت قبعة، عزف على الغيتار",

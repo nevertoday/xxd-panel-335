@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 335｜Underground Stamp
+# XXD Panel 335｜Speckled Spot-Colour Blocks · Screenprint · Handmade Sticker
 
 **Cuts the subject of your photo into an underground street badge that still reads when shrunk very small.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The lower half shifts to an ink print on coarse paper, compressing the rich interplay of light and shadow into mottled colour blocks. Just a few colours remain, with a small stamp in the corner.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A shop stamp on the salt pans"><br><strong>A shop stamp on the salt pans</strong><br>“EST. いつかの どこかで” (established sometime, somewhere) sits at the lower left of the sunset salt pans image. A red “塩” (salt) stamp sits at the lower right. Those few lines of lettering turn the landscape image into the salt shop's own label.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="One green, printed light and heavy"><br><strong>One green, printed light and heavy</strong><br>Coarse paper takes ink unevenly, leaving breaks in the lines. The greenhouse image uses just one deep green: the foliage below prints as a solid, heavy mass, while the mist above breaks into scattered green dots. With the dots spaced loosely, the roof feels light; even one colour doesn't feel dull.</td>
+  </tr>
+</table>
+
+**Steal this trick:** For a hand-printed feel, reduce the palette to two or three spot colours and layer them by printing each colour from a separate plate. Skip gradients, then ask for broken ink lines and white gaps in the colour blocks. It works for a coffee cup or an old bicycle too; add a small stamp in the corner and it feels like a sticker from a market.
+
+Copy this line:
+
+> Coarse-fibre paper, the texture of screenprinting and rubber-stamp ink, two or three spot colours printed in layers from separate plates, no gradients; render the main subject as a rough silhouette with broken ink lines, white gaps and speckled texture, and a small stamp in the corner.
+
+**When to use it:** Use this for images of landscapes or objects with clear silhouettes: a volcano crater, a greenhouse, a jam jar, or a riverside cottage.
+
+**Formerly:** Underground Stamp<br>**Keywords:** Underground culture · Street badge · Bold silhouette · Hand printing · Reads small
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 335 prompt.
 
-- **What it looks like:** The subject, action or key object is pressed into one strong-outline symbol built from circles, arcs, thick lines and solid blocks, with irregular hand-drawn edges that stay recognisable even at sticker size. There are only two to five spot colours, such as red, warm white, black, forest green or deep blue, with the uneven ink and slight misregistration of screen printing, rubber stamps, stickers and photocopies. The mark often sits off to one side or is partly cropped, with empty space and one or two small supporting elements. Text is at most an abbreviation, number or stamped bold tag.
-- **Keywords:** Underground culture · Street badge · Bold silhouette · Hand printing · Reads small
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
